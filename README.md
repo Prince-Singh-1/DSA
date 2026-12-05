@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prince-Singh-1/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Prince-Singh-1/DSA/tree/master/2409-count-days-spent-together) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/Prince-Singh-1/DSA/tree/master/2483-minimum-penalty-for-a-shop) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Prince-Singh-1/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Prince-Singh-1/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Prefix Sum
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prince-Singh-1/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/Prince-Singh-1/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Prince-Singh-1/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
 | ------- |
@@ -94,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Prince-Singh-1/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Prince-Singh-1/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
