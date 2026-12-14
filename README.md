@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Prince-Singh-1/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Prince-Singh-1/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1604-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period](https://github.com/Prince-Singh-1/DSA/tree/master/1604-alert-using-same-key-card-three-or-more-times-in-a-one-hour-period) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Prince-Singh-1/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/Prince-Singh-1/DSA/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2747-count-zero-request-servers](https://github.com/Prince-Singh-1/DSA/tree/master/2747-count-zero-request-servers) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Prince-Singh-1/DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -96,8 +97,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Prince-Singh-1/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Prince-Singh-1/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Stack
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Prince-Singh-1/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Prince-Singh-1/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
